@@ -1,0 +1,83 @@
+{
+  "name": "BasicChip",
+  "description": "Chip/tag component for labeling content, with optional leading icon. Label text color should use a label color token.",
+  "figmaUrl": "https://www.figma.com/design/Qtj3xOgJHWnpWXP3c2UFuM/AutoStore-Design-System?node-id=462-5086",
+  "element": "div",
+  "variants": {
+    "style": {
+      "type": "enum",
+      "values": ["Outlined", "Filled"],
+      "default": "Outlined"
+    }
+  },
+  "props": {
+    "chipLabel": {
+      "type": "string",
+      "default": "Chip Label"
+    },
+    "showIcon": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "slots": ["icon"],
+  "states": ["default"],
+  "tokens": {
+    "surface": {
+      "filled": "var(--surface\\/interactive-base-active, #e4e0de)",
+      "outlined": "var(--surface\\/interactive-base-default, #ffffff)"
+    },
+    "border": {
+      "outlined": "var(--border\\/on-standard\\/surface-default, #ccc7c4)"
+    },
+    "text": {
+      "primary": "var(--text\\/on-standard\\/primary, #2c2b2a)"
+    },
+    "font": {
+      "family": "var(--font\\/family\\/circular, 'CircularXX', sans-serif)",
+      "weight": "var(--font\\/weight\\/regular, 400)"
+    }
+  },
+  "styles": {
+    "shape": {
+      "borderRadius": "100px"
+    },
+    "spacing": {
+      "paddingX": "0.5rem",
+      "paddingY": "0.25rem",
+      "gap": "0.25rem"
+    },
+    "icon": {
+      "size": "14px",
+      "source": "20px folder icon, scaled to 14px"
+    }
+  },
+  "typography": {
+    "label": {
+      "token": "body-xs/default",
+      "fontSize": "12px",
+      "lineHeight": 1.4,
+      "fontFamily": "var(--font\\/family\\/circular, 'CircularXX', sans-serif)",
+      "fontWeight": "var(--font\\/weight\\/regular, 400)",
+      "letterSpacing": 0,
+      "textAlign": "center",
+      "whiteSpace": "nowrap"
+    }
+  },
+  "accessibility": {
+    "role": "generic",
+    "focusable": false,
+    "notes": "Chip is a label/tag element, not interactive by default. If used as a filter or toggle, add role='button' and keyboard handling."
+  },
+  "variantStyles": {
+    "Outlined": {
+      "background": "var(--surface\\/interactive-base-default, #ffffff)",
+      "border": "1px solid var(--border\\/on-standard\\/surface-default, #ccc7c4)"
+    },
+    "Filled": {
+      "background": "var(--surface\\/interactive-base-active, #e4e0de)",
+      "border": "none"
+    }
+  },
+  "notes": "Component description in Figma states: 'Should be label color token' — label text color must be driven by a design token, not a hardcoded value."
+}

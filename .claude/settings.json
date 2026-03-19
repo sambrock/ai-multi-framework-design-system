@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun install:*)",
+      "mcp__figma__get_design_context",
+      "mcp__figma__get_screenshot",
+      "WebSearch"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "figma",
+    "webflow"
+  ],
+  "autoMemoryEnabled": true
+}
